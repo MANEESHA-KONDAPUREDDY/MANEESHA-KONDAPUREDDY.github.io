@@ -3,16 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Maneesha Kondapureddy — Final-year B.Tech CSE student & Full-Stack Developer. Building production web applications with PHP, JavaScript, MySQL." />
+  <meta name="description" content="Maneesha Kondapureddy — Full-Stack Developer (React, TypeScript, PHP, MySQL). 2026 B.Tech CSE graduate shipping production web applications since 2024, with four live properties serving real users." />
   <meta name="author" content="Maneesha Kondapureddy" />
+  <meta property="og:title" content="Maneesha Kondapureddy — Full-Stack Developer" />
+  <meta property="og:description" content="React & TypeScript front ends, PHP & MySQL back ends. 4 live production web apps. Available to join immediately." />
+  <meta property="og:image" content="https://maneesha-kondapureddy.github.io/mee.jpeg" />
+  <meta property="og:url" content="https://maneesha-kondapureddy.github.io/" />
+  <meta name="theme-color" content="#0a0a0f" />
   <title>Maneesha Kondapureddy — Full-Stack Developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230a0a0f%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27monospace%27 font-size=%2726%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%237c5cff%27%3EMK%3C/text%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <!-- Intro loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-logo">
+      <span class="lb lb-l">&lt;</span><span class="lm">MK</span><span class="lb lb-r">/&gt;</span>
+    </div>
+    <div class="loader-bar"><span></span></div>
+  </div>
 
   <!-- Scroll progress bar -->
   <div class="scroll-progress" id="scrollProgress"></div>
@@ -34,7 +48,7 @@
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <a href="mailto:maneesha.k2110@gmail.com" class="nav-cta">Hire Me</a>
+        <a href="mailto:maneesha.k2110@gmail.com" class="nav-cta magnetic">Hire Me</a>
       </div>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -46,45 +60,45 @@
   <!-- Hero -->
   <section class="hero" id="home">
     <div class="hero-bg">
-      <div class="orb orb-1"></div>
-      <div class="orb orb-2"></div>
+      <div class="orb orb-1" data-parallax="0.25"></div>
+      <div class="orb orb-2" data-parallax="-0.18"></div>
       <div class="grid-overlay"></div>
+      <div class="particles" id="particles"></div>
     </div>
 
     <div class="container hero-container">
       <div class="hero-content">
-        <div class="hero-badge">
+        <div class="hero-badge intro">
           <span class="status-dot"></span>
-          B.Tech CSE Graduate · Available now
+          B.Tech CSE 2026 · Available to join immediately
         </div>
 
         <h1 class="hero-title">
-          <span class="line">Hi, I'm <span class="gradient-text">Maneesha</span></span>
-          <span class="line">I build <span class="rotating-text">
+          <span class="line intro">Hi, I'm <span class="gradient-text split-letters">Maneesha</span></span>
+          <span class="line intro">I build <span class="rotating-text">
             <span>web apps</span>
-            <span>SaaS products</span>
+            <span>learning platforms</span>
             <span>full-stack systems</span>
-            <span>scalable UIs</span>
+            <span>responsive UIs</span>
           </span></span>
         </h1>
 
-        <p class="hero-subtitle">
-          Recent B.Tech CSE graduate with <strong>4 production web applications</strong> shipped solo —
-          including a self-built SaaS that converts resumes into portfolios. I write clean code in
-          <span class="tech-pill">Python</span>
-          <span class="tech-pill">JavaScript</span>
-          <span class="tech-pill">PHP</span>
-          <span class="tech-pill">MySQL</span>
+        <p class="hero-subtitle intro">
+          Full-stack developer shipping production web applications since 2024, with
+          <strong>4 live properties serving real users</strong>. I build front ends in
+          <span class="tech-pill">React</span><span class="tech-pill">TypeScript</span>
+          and back ends in
+          <span class="tech-pill">PHP</span><span class="tech-pill">MySQL</span>
         </p>
 
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary">
+        <div class="hero-cta intro">
+          <a href="#projects" class="btn btn-primary magnetic">
             View My Work
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M5 12h14M12 5l7 7-7 7"/>
             </svg>
           </a>
-          <a href="../Maneesha_Kondapureddy_Resume.pdf" class="btn btn-secondary" download>
+          <a href="Maneesha_Kondapureddy_Resume.pdf" class="btn btn-secondary magnetic" download>
             Download Resume
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
@@ -92,31 +106,31 @@
           </a>
         </div>
 
-        <div class="hero-stats">
+        <div class="hero-stats intro">
           <div class="stat">
-            <div class="stat-num">4</div>
-            <div class="stat-label">Live Projects</div>
+            <div class="stat-num"><span class="count" data-to="4">0</span></div>
+            <div class="stat-label">Live production apps</div>
           </div>
           <div class="stat-divider"></div>
           <div class="stat">
-            <div class="stat-num">8.0</div>
+            <div class="stat-num"><span class="count" data-to="2">0</span>+</div>
+            <div class="stat-label">Years shipping</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <div class="stat-num"><span class="count" data-to="100">0</span>+</div>
+            <div class="stat-label">Student applications</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <div class="stat-num"><span class="count" data-to="8.0" data-decimals="1">0</span></div>
             <div class="stat-label">CGPA</div>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <div class="stat-num">98%</div>
-            <div class="stat-label">Class X</div>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <div class="stat-num">1+</div>
-            <div class="stat-label">Yr Experience</div>
           </div>
         </div>
       </div>
 
       <div class="hero-visual">
-        <div class="hero-photo-wrap">
+        <div class="hero-photo-wrap" id="heroPhoto">
           <div class="hero-photo-glow"></div>
           <div class="hero-photo-ring"></div>
           <div class="hero-photo-frame">
@@ -132,7 +146,7 @@
             </div>
             <div class="badge-text">
               <strong>Full-Stack</strong>
-              <span>Developer</span>
+              <span>React · PHP</span>
             </div>
           </div>
 
@@ -157,7 +171,7 @@
             <span class="status-dot"></span>
             <div class="badge-text">
               <strong>Available</strong>
-              <span>Open to roles</span>
+              <span>Join immediately</span>
             </div>
           </div>
         </div>
@@ -173,39 +187,34 @@
     </a>
   </section>
 
-  <!-- Scrolling marquee -->
+  <!-- Scrolling marquee (two rows, opposite directions) -->
   <section class="marquee-section">
     <div class="marquee">
       <div class="marquee-track">
-        <span class="m-text">Full-Stack Developer</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">4 Live Production Apps</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">SaaS Builder</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">End-to-End Delivery</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">B.Tech CSE</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">Available Now</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">Open to Relocation</span>
-        <span class="m-star">✦</span>
-        <!-- duplicate for seamless loop -->
-        <span class="m-text">Full-Stack Developer</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">4 Live Production Apps</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">SaaS Builder</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">End-to-End Delivery</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">B.Tech CSE</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">Available Now</span>
-        <span class="m-star">✦</span>
-        <span class="m-text">Open to Relocation</span>
-        <span class="m-star">✦</span>
+        <span class="m-text">Full-Stack Developer</span><span class="m-star">✦</span>
+        <span class="m-text">4 Live Production Apps</span><span class="m-star">✦</span>
+        <span class="m-text">End-to-End Delivery</span><span class="m-star">✦</span>
+        <span class="m-text">B.Tech CSE 2026</span><span class="m-star">✦</span>
+        <span class="m-text">Available Immediately</span><span class="m-star">✦</span>
+        <span class="m-text">Open to Relocation</span><span class="m-star">✦</span>
+        <span class="m-text">Full-Stack Developer</span><span class="m-star">✦</span>
+        <span class="m-text">4 Live Production Apps</span><span class="m-star">✦</span>
+        <span class="m-text">End-to-End Delivery</span><span class="m-star">✦</span>
+        <span class="m-text">B.Tech CSE 2026</span><span class="m-star">✦</span>
+        <span class="m-text">Available Immediately</span><span class="m-star">✦</span>
+        <span class="m-text">Open to Relocation</span><span class="m-star">✦</span>
+      </div>
+    </div>
+    <div class="marquee marquee-reverse">
+      <div class="marquee-track">
+        <span class="m-chip">React.js</span><span class="m-chip">TypeScript</span><span class="m-chip">Angular</span>
+        <span class="m-chip">JavaScript</span><span class="m-chip">PHP</span><span class="m-chip">MySQL</span>
+        <span class="m-chip">REST APIs</span><span class="m-chip">jQuery</span><span class="m-chip">Bootstrap</span>
+        <span class="m-chip">C#</span><span class="m-chip">Git</span><span class="m-chip">cPanel</span><span class="m-chip">Vercel</span>
+        <span class="m-chip">React.js</span><span class="m-chip">TypeScript</span><span class="m-chip">Angular</span>
+        <span class="m-chip">JavaScript</span><span class="m-chip">PHP</span><span class="m-chip">MySQL</span>
+        <span class="m-chip">REST APIs</span><span class="m-chip">jQuery</span><span class="m-chip">Bootstrap</span>
+        <span class="m-chip">C#</span><span class="m-chip">Git</span><span class="m-chip">cPanel</span><span class="m-chip">Vercel</span>
       </div>
     </div>
   </section>
@@ -215,44 +224,44 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="section-num">01</span>
-        <h2 class="section-title">About Me</h2>
-        <div class="section-line"></div>
+        <h2 class="section-title mask-title"><span>About Me</span></h2>
+        <div class="section-line grow-line"></div>
       </div>
 
       <div class="about-grid">
-        <div class="about-text fade-left">
-          <p class="lead">
-            I'm a recent Computer Science graduate from <strong>Rise Krishna Sai Group of Institutions</strong>,
-            Ongole, with a passion for building things that work end-to-end.
+        <div class="about-text" data-stagger>
+          <p class="lead fade-up">
+            I'm a <strong>2026 B.Tech Computer Science graduate</strong> from Rise Krishna Sai Group of Institutions,
+            Ongole, and a full-stack developer who has been shipping production web applications since 2024.
           </p>
-          <p>
-            What sets me apart? I've shipped <strong>4 live production applications</strong> solo — from requirements
-            gathering and wireframing all the way to deployment, hosting, and ongoing maintenance. No teammates to
-            lean on, no shortcuts skipped.
+          <p class="fade-up">
+            I've owned complete delivery cycles end-to-end — <strong>requirements, UI development, MySQL schema design,
+            server-side logic, deployment and ongoing maintenance</strong> — as the sole developer on every project.
+            Four of those properties are live today and serve real users.
           </p>
-          <p>
-            My biggest win so far is <strong>Resume2Website</strong> —
-            a SaaS product I built end-to-end that converts resume PDFs into ready-to-deploy portfolio sites. Custom PDF
-            parser, multi-template renderer, one-click ZIP download. Shipped to a live domain in under 4 weeks.
+          <p class="fade-up">
+            At <strong>Campus Aggregator</strong> I built the company website and <strong>Campus Aggregator Connect</strong>,
+            a learning platform where candidates take finance courses, attempt assessments and earn verifiable certificates.
+            At <strong>HMGENX</strong> I built the corporate site and an internship portal that has handled
+            <strong>100+ student applications</strong>.
           </p>
-          <p>
-            I'm currently working as a <strong>Frontend Developer at HMGENX</strong>, where I've replaced their entire
-            paper-based student onboarding workflow with a structured form-driven UI backed by MySQL. I love taking
-            ambiguous business requirements and turning them into pixel-perfect, fast-loading interfaces.
+          <p class="fade-up">
+            I build front ends in React and TypeScript, back ends in PHP and MySQL, and I enjoy turning founder-level
+            requirements into live, working features on short delivery cycles.
           </p>
 
-          <div class="about-meta">
+          <div class="about-meta fade-up">
             <div class="meta-item">
               <span class="meta-label">Location</span>
               <span class="meta-value">Ongole, Andhra Pradesh</span>
             </div>
             <div class="meta-item">
               <span class="meta-label">Education</span>
-              <span class="meta-value">B.Tech CSE · 2022–2026 · Graduated</span>
+              <span class="meta-value">B.Tech CSE · 2022–2026 · CGPA 8.0</span>
             </div>
             <div class="meta-item">
               <span class="meta-label">Available</span>
-              <span class="meta-value">Now · Open to relocation</span>
+              <span class="meta-value">Immediately · Open to relocation</span>
             </div>
             <div class="meta-item">
               <span class="meta-label">Languages</span>
@@ -262,7 +271,7 @@
         </div>
 
         <div class="about-visual fade-right">
-          <div class="profile-card">
+          <div class="profile-card tilt">
             <div class="profile-glow"></div>
             <div class="profile-content">
               <div class="profile-avatar">
@@ -271,16 +280,16 @@
               <div class="profile-name">Maneesha Kondapureddy</div>
               <div class="profile-title">Full-Stack Developer</div>
               <div class="profile-tags">
-                <span>SaaS Builder</span>
+                <span>React &amp; TypeScript</span>
+                <span>PHP / MySQL</span>
                 <span>End-to-End</span>
-                <span>Production-Ready</span>
               </div>
               <div class="profile-divider"></div>
-              <ul class="profile-list">
-                <li><span class="check">✓</span> Solo full-cycle delivery</li>
-                <li><span class="check">✓</span> 4 deployed apps with real users</li>
-                <li><span class="check">✓</span> Owns hosting, DNS, deployment</li>
-                <li><span class="check">✓</span> Strong fundamentals (8.0 CGPA)</li>
+              <ul class="profile-list" data-stagger>
+                <li class="pop-in"><span class="check">✓</span> Sole developer on every project</li>
+                <li class="pop-in"><span class="check">✓</span> 4 live apps with real users</li>
+                <li class="pop-in"><span class="check">✓</span> Owns hosting, deployment &amp; upkeep</li>
+                <li class="pop-in"><span class="check">✓</span> CGPA 8.0 · Class X 98% · XII 86%</li>
               </ul>
             </div>
           </div>
@@ -294,73 +303,81 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="section-num">02</span>
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="section-line"></div>
+        <h2 class="section-title mask-title"><span>Technical Skills</span></h2>
+        <div class="section-line grow-line"></div>
       </div>
 
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
-            </svg>
-          </div>
-          <h3>Languages</h3>
-          <ul>
-            <li>Python <span class="level">Intermediate</span></li>
-            <li>JavaScript (ES6+) <span class="level">Proficient</span></li>
-            <li>PHP <span class="level">Proficient</span></li>
-            <li>SQL <span class="level">Proficient</span></li>
-            <li>HTML5 / CSS3 <span class="level">Expert</span></li>
-          </ul>
-        </div>
-
-        <div class="skill-card reveal">
+      <div class="skills-grid" data-stagger>
+        <div class="skill-card flip-up tilt">
           <div class="skill-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
             </svg>
           </div>
           <h3>Frontend</h3>
-          <ul>
-            <li>React <span class="level">Beginner</span></li>
-            <li>Bootstrap <span class="level">Proficient</span></li>
-            <li>Responsive Design <span class="level">Expert</span></li>
-            <li>Flexbox & Grid <span class="level">Expert</span></li>
-            <li>Pixel-perfect UI <span class="level">Expert</span></li>
-          </ul>
+          <div class="chips" data-stagger="55" data-stagger-base="350">
+            <span class="chip pop-in">React.js</span>
+            <span class="chip pop-in">TypeScript</span>
+            <span class="chip pop-in">Angular</span>
+            <span class="chip pop-in">JavaScript (ES6+)</span>
+            <span class="chip pop-in">jQuery</span>
+            <span class="chip pop-in">HTML5</span>
+            <span class="chip pop-in">CSS3</span>
+            <span class="chip pop-in">Bootstrap</span>
+          </div>
+          <p class="skill-note">Responsive, cross-browser UIs checked on Chrome, Firefox, Edge and mobile Safari.</p>
         </div>
 
-        <div class="skill-card reveal">
+        <div class="skill-card flip-up tilt">
           <div class="skill-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
             </svg>
           </div>
-          <h3>Backend & DB</h3>
-          <ul>
-            <li>PHP <span class="level">Proficient</span></li>
-            <li>MySQL <span class="level">Proficient</span></li>
-            <li>REST APIs <span class="level">Proficient</span></li>
-            <li>Auth & Sessions <span class="level">Proficient</span></li>
-            <li>Form-driven UX <span class="level">Expert</span></li>
-          </ul>
+          <h3>Backend &amp; Data</h3>
+          <div class="chips" data-stagger="55" data-stagger-base="350">
+            <span class="chip pop-in">PHP</span>
+            <span class="chip pop-in">MySQL</span>
+            <span class="chip pop-in">SQL</span>
+            <span class="chip pop-in">REST APIs</span>
+            <span class="chip pop-in">Schema design</span>
+            <span class="chip pop-in">Server-side forms</span>
+            <span class="chip pop-in">C#</span>
+          </div>
+          <p class="skill-note">REST-style PHP endpoints and MySQL schemas behind every live project.</p>
         </div>
 
-        <div class="skill-card reveal">
+        <div class="skill-card flip-up tilt">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+            </svg>
+          </div>
+          <h3>Hosting &amp; Deployment</h3>
+          <div class="chips" data-stagger="55" data-stagger-base="350">
+            <span class="chip pop-in">cPanel</span>
+            <span class="chip pop-in">Vercel</span>
+            <span class="chip pop-in">GitHub Pages</span>
+            <span class="chip pop-in">phpMyAdmin</span>
+          </div>
+          <p class="skill-note">Production deployment and ongoing maintenance of four live properties.</p>
+        </div>
+
+        <div class="skill-card flip-up tilt">
           <div class="skill-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
             </svg>
           </div>
-          <h3>Tools & DevOps</h3>
-          <ul>
-            <li>Git & GitHub <span class="level">Proficient</span></li>
-            <li>VS Code <span class="level">Daily</span></li>
-            <li>cPanel <span class="level">Proficient</span></li>
-            <li>Web Hosting <span class="level">Proficient</span></li>
-            <li>Domain & DNS <span class="level">Proficient</span></li>
-          </ul>
+          <h3>Tools &amp; Practices</h3>
+          <div class="chips" data-stagger="55" data-stagger-base="350">
+            <span class="chip pop-in">Git &amp; GitHub</span>
+            <span class="chip pop-in">VS Code</span>
+            <span class="chip pop-in">Postman</span>
+            <span class="chip pop-in">GitHub Copilot</span>
+            <span class="chip pop-in">Full SDLC ownership</span>
+          </div>
+          <p class="skill-note">From requirements and wireframes to live releases and fixes on request.</p>
         </div>
       </div>
     </div>
@@ -371,53 +388,95 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="section-num">03</span>
-        <h2 class="section-title">Experience</h2>
-        <div class="section-line"></div>
+        <h2 class="section-title mask-title"><span>Experience</span></h2>
+        <div class="section-line grow-line"></div>
       </div>
 
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-marker">
-            <span class="pulse"></span>
-          </div>
-          <div class="timeline-card">
-            <div class="timeline-header">
-              <div>
-                <h3>Frontend Developer Intern</h3>
-                <div class="company">HMGENX · Ongole, Andhra Pradesh</div>
-              </div>
-              <span class="period current">2024 — Present</span>
-            </div>
-            <ul class="timeline-list">
-              <li>Built and deployed <strong>2 production websites</strong>: corporate site (hmgenx.com) and internship management portal (internships.hmgenx.com).</li>
-              <li>Translated business requirements into responsive, pixel-perfect UIs using HTML5, CSS3, Flexbox/Grid, and JavaScript.</li>
-              <li>Owned full development lifecycle independently: requirements gathering → wireframing → development → deployment → ongoing maintenance.</li>
-              <li>Replaced manual student-onboarding process with structured form-driven UI backed by MySQL, eliminating paper-based workflow.</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
-            </div>
-          </div>
-        </div>
+      <div class="timeline" id="timeline">
+        <div class="timeline-progress" id="timelineProgress"></div>
 
-        <div class="timeline-item reveal">
+        <div class="timeline-item fade-left">
           <div class="timeline-marker"></div>
           <div class="timeline-card">
             <div class="timeline-header">
               <div>
-                <h3>B.Tech, Computer Science & Engineering</h3>
+                <h3>Web Developer</h3>
+                <div class="company">Campus Aggregator · Remote (Mumbai, India)</div>
+              </div>
+              <span class="period">Jul 2026 — Nov 2026</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Built and shipped the company's official website (<a href="https://campusaggregator.in" target="_blank" rel="noopener">campusaggregator.in</a>) end-to-end — course catalogue for <strong>14 finance certification programs</strong>, NISM certification section, and enquiry/lead-capture forms.</li>
+              <li>Developed and deployed <strong>Campus Aggregator Connect</strong> (<a href="https://lmsca.campusaggregator.in" target="_blank" rel="noopener">lmsca.campusaggregator.in</a>), the learning platform where candidates take finance courses, track progress, attempt assessments and earn verifiable certificates.</li>
+              <li>Implemented responsive cross-device layouts, server-side form handling and PHP/MySQL data flows; managed production deployment and maintenance on cPanel hosting.</li>
+              <li>Worked directly with the founder on requirements and shipped features on short delivery cycles, owning development, testing and live releases.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>cPanel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-right">
+          <div class="timeline-marker"><span class="pulse"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Full-Stack Web Developer (Part-time)</h3>
+                <div class="company">HMGENX Pvt Ltd · Ongole, Andhra Pradesh</div>
+              </div>
+              <span class="period current">Jul 2024 — Present</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Delivered <strong>2 production websites</strong> end-to-end: corporate site (<a href="https://hmgenx.in" target="_blank" rel="noopener">hmgenx.in</a>) and internship management portal (<a href="https://internships.hmgenx.in" target="_blank" rel="noopener">internships.hmgenx.in</a>) serving <strong>100+ student applications</strong>.</li>
+              <li>Owned the full SDLC solo: requirements gathering, wireframing, development, MySQL schema design, REST-style PHP endpoints, cPanel deployment and ongoing maintenance.</li>
+              <li>Migrated paper-based student onboarding to a structured digital form system backed by MySQL, eliminating manual data entry for 100+ registrations.</li>
+              <li>Built responsive, cross-browser UIs in HTML5, CSS3, JavaScript and jQuery, verified on Chrome, Firefox, Edge and mobile Safari.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>jQuery</span><span>HTML5</span><span>CSS3</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-left">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>B.Tech, Computer Science &amp; Engineering</h3>
                 <div class="company">Rise Krishna Sai Group of Institutions, Ongole</div>
               </div>
               <span class="period">2022 — 2026</span>
             </div>
             <ul class="timeline-list">
-              <li>CGPA: <strong>8.0 / 10</strong> · Top quartile of class.</li>
-              <li>Class XII: <strong>86%</strong> · Class X: <strong>98%</strong> — consistent academic performer.</li>
-              <li>Coursework: Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks, Software Engineering.</li>
+              <li>CGPA: <strong>8.0 / 10</strong></li>
+              <li>Class XII: <strong>86%</strong> · Class X: <strong>98%</strong></li>
             </ul>
             <div class="timeline-tags">
               <span>DSA</span><span>DBMS</span><span>OS</span><span>Networks</span>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="certs" data-stagger>
+        <div class="cert-card zoom-out tilt">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg>
+          </div>
+          <div>
+            <div class="cert-title">Responsive Web Design</div>
+            <div class="cert-meta">freeCodeCamp · Aug 2025 · ~300 hrs</div>
+          </div>
+        </div>
+        <div class="cert-card zoom-out tilt">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg>
+          </div>
+          <div>
+            <div class="cert-title">Front End Development (HTML5, CSS)</div>
+            <div class="cert-meta">Great Learning · Jun 2024</div>
           </div>
         </div>
       </div>
@@ -429,151 +488,241 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="section-num">04</span>
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="section-line"></div>
-        <p class="section-sub">All 4 are live in production. Click any card to visit the deployed site.</p>
+        <h2 class="section-title mask-title"><span>Projects</span></h2>
+        <div class="section-line grow-line"></div>
+        <p class="section-sub">Live sites — hover a screenshot to scroll through the real page, or open it.</p>
       </div>
 
-      <div class="projects-grid">
+      <div class="filters reveal" role="tablist" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="company" role="tab" aria-selected="false">Company work</button>
+        <button class="filter-btn" data-filter="personal" role="tab" aria-selected="false">Client &amp; personal</button>
+        <span class="filter-pill" aria-hidden="true"></span>
+      </div>
 
-        <article class="project-card featured reveal">
-          <div class="project-badge">Featured · SaaS</div>
-          <div class="project-visual">
-            <div class="project-mockup r2w">
-              <div class="mockup-bar"></div>
-              <div class="mockup-content">
-                <div class="mockup-line w-80"></div>
-                <div class="mockup-line w-60"></div>
-                <div class="mockup-line w-90"></div>
-                <div class="mockup-cta">Convert Resume →</div>
-              </div>
-            </div>
-          </div>
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- LMS (featured) -->
+        <article class="project-card featured clip-reveal" data-cat="company">
+          <div class="project-badge">Featured · Live</div>
+          <a class="shot" href="https://lmsca.campusaggregator.in" target="_blank" rel="noopener" aria-label="Open Campus Aggregator Connect">
+            <div class="shot-bar"><i></i><i></i><i></i><span>lmsca.campusaggregator.in</span></div>
+            <div class="shot-view tall"><img src="assets/projects/lmsca.webp" alt="Campus Aggregator Connect learning platform" loading="lazy" width="760" height="1462" /></div>
+            <span class="shot-hint">Hover to scroll ↓</span>
+          </a>
           <div class="project-body">
             <div class="project-header">
-              <h3>Resume2Website</h3>
-              <span class="project-status" title="Site is being rebuilt">
-                <span class="status-dot-amber"></span>
-                Rebuilding
-              </span>
-            </div>
-            <p class="project-desc">
-              End-to-end SaaS that converts resume PDFs into deploy-ready portfolio websites with zero manual editing.
-              Built solo and shipped to a live domain in under 4 weeks.
-            </p>
-            <ul class="project-highlights">
-              <li>Custom PDF text extraction pipeline</li>
-              <li>Dynamic multi-template renderer</li>
-              <li>One-click ZIP download flow</li>
-            </ul>
-            <div class="project-tags">
-              <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>PDF Parser</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-visual">
-            <div class="project-mockup style">
-              <div class="mockup-bar"></div>
-              <div class="mockup-grid">
-                <div></div><div></div><div></div>
-                <div></div><div></div><div></div>
-              </div>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-header">
-              <h3>StylePalette</h3>
-              <a href="https://stylepalette.in" target="_blank" rel="noopener" class="project-link" aria-label="Visit StylePalette">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M7 7h10v10"/>
-                </svg>
+              <h3>Campus Aggregator Connect</h3>
+              <a href="https://lmsca.campusaggregator.in" target="_blank" rel="noopener" class="project-link" aria-label="Visit Campus Aggregator Connect">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
               </a>
             </div>
+            <div class="project-kicker">Learning platform · Campus Aggregator</div>
             <p class="project-desc">
-              Responsive fashion e-commerce platform with category filtering and mobile-first product discovery.
+              The learning platform where candidates take finance courses, track progress, attempt assessments and
+              earn verifiable certificates. Built and deployed end-to-end.
             </p>
             <ul class="project-highlights">
-              <li>Mobile-first responsive design</li>
-              <li>Clean component hierarchy</li>
-              <li>Optimized navigation UX</li>
+              <li>Course progress and assessments</li>
+              <li>Verifiable certificates</li>
+              <li>PHP/MySQL data flows, deployed on cPanel</li>
             </ul>
             <div class="project-tags">
-              <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML5/CSS3</span>
             </div>
           </div>
         </article>
 
-        <article class="project-card reveal">
-          <div class="project-visual">
-            <div class="project-mockup intern">
-              <div class="mockup-bar"></div>
-              <div class="mockup-form">
-                <div class="form-row"></div>
-                <div class="form-row"></div>
-                <div class="form-row short"></div>
-                <div class="form-btn">Apply</div>
-              </div>
+        <!-- Campus Aggregator website -->
+        <article class="project-card clip-reveal" data-cat="company">
+          <a class="shot" href="https://campusaggregator.in" target="_blank" rel="noopener" aria-label="Open campusaggregator.in">
+            <div class="shot-bar"><i></i><i></i><i></i><span>campusaggregator.in</span></div>
+            <div class="shot-view"><img src="assets/projects/campusaggregator.webp" alt="Campus Aggregator website" loading="lazy" width="760" height="1462" /></div>
+            <span class="shot-hint">Hover to scroll ↓</span>
+          </a>
+          <div class="project-body">
+            <div class="project-header">
+              <h3>Campus Aggregator Website</h3>
+              <a href="https://campusaggregator.in" target="_blank" rel="noopener" class="project-link" aria-label="Visit Campus Aggregator">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+            <div class="project-kicker">Company website · Campus Aggregator</div>
+            <p class="project-desc">
+              Official website with a course catalogue for 14 finance certification programs, an NISM certification
+              section, and enquiry / lead-capture forms.
+            </p>
+            <div class="project-tags">
+              <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>cPanel</span>
             </div>
           </div>
+        </article>
+
+        <!-- HMGENX internship portal -->
+        <article class="project-card clip-reveal" data-cat="company">
+          <a class="shot" href="https://internships.hmgenx.in" target="_blank" rel="noopener" aria-label="Open HMGENX internship portal">
+            <div class="shot-bar"><i></i><i></i><i></i><span>internships.hmgenx.in</span></div>
+            <div class="shot-view"><img src="assets/projects/internships.webp" alt="HMGENX internship portal" loading="lazy" width="760" height="1041" /></div>
+            <span class="shot-hint">Hover to scroll ↓</span>
+          </a>
           <div class="project-body">
             <div class="project-header">
               <h3>HMGENX Internship Portal</h3>
-              <a href="https://internships.hmgenx.com" target="_blank" rel="noopener" class="project-link" aria-label="Visit Internship Portal">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M7 7h10v10"/>
-                </svg>
+              <a href="https://internships.hmgenx.in" target="_blank" rel="noopener" class="project-link" aria-label="Visit HMGENX internship portal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
               </a>
             </div>
+            <div class="project-kicker">Internship management · HMGENX</div>
             <p class="project-desc">
-              Full internship management system handling student registrations, application tracking, and admin workflows.
+              Internship management portal serving 100+ student applications. Replaced paper-based onboarding with
+              a structured digital form system backed by MySQL.
             </p>
-            <ul class="project-highlights">
-              <li>Student registration & tracking</li>
-              <li>Admin dashboard workflows</li>
-              <li>MySQL-backed data layer</li>
-            </ul>
             <div class="project-tags">
               <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML/CSS</span>
             </div>
           </div>
         </article>
 
-        <article class="project-card reveal">
-          <div class="project-visual">
-            <div class="project-mockup corp">
-              <div class="mockup-bar"></div>
-              <div class="mockup-hero">
-                <div class="mockup-line w-50"></div>
-                <div class="mockup-line w-70"></div>
-                <div class="mockup-cta dark">Get Started</div>
-              </div>
-            </div>
-          </div>
+        <!-- HMGENX corporate -->
+        <article class="project-card clip-reveal" data-cat="company">
+          <a class="shot" href="https://hmgenx.in" target="_blank" rel="noopener" aria-label="Open hmgenx.in">
+            <div class="shot-bar"><i></i><i></i><i></i><span>hmgenx.in</span></div>
+            <div class="shot-view"><img src="assets/projects/hmgenx.webp" alt="HMGENX corporate website" loading="lazy" width="760" height="1457" /></div>
+            <span class="shot-hint">Hover to scroll ↓</span>
+          </a>
           <div class="project-body">
             <div class="project-header">
               <h3>HMGENX Corporate Website</h3>
-              <a href="https://hmgenx.com" target="_blank" rel="noopener" class="project-link" aria-label="Visit HMGENX">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M7 7h10v10"/>
-                </svg>
+              <a href="https://hmgenx.in" target="_blank" rel="noopener" class="project-link" aria-label="Visit HMGENX">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
               </a>
             </div>
+            <div class="project-kicker">Corporate website · HMGENX</div>
             <p class="project-desc">
-              Responsive corporate website delivered solo from blank canvas to live production with fast load times.
+              Responsive corporate website for a digital agency, delivered solo from requirements to live production
+              and maintained since.
             </p>
-            <ul class="project-highlights">
-              <li>Fast page load performance</li>
-              <li>Cross-browser consistency</li>
-              <li>Solo end-to-end delivery</li>
-            </ul>
             <div class="project-tags">
               <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
             </div>
           </div>
         </article>
 
+        <!-- Kiyaraa -->
+        <article class="project-card clip-reveal" data-cat="personal">
+          <a class="shot shot-mock" href="https://github.com/MANEESHA-KONDAPUREDDY/kiyaraa" target="_blank" rel="noopener" aria-label="Open Kiyaraa Resort code on GitHub">
+            <div class="shot-bar"><i></i><i></i><i></i><span>Kiyaraa Resort · booking</span></div>
+            <div class="shot-view booking-mock">
+              <div class="bm-head"><span class="bm-logo">Kiyaraa</span><span class="bm-dates">Check-in → Check-out</span></div>
+              <div class="bm-rooms">
+                <div class="bm-room"><b></b><span>Deluxe</span><em>Available</em></div>
+                <div class="bm-room sel"><b></b><span>Suite</span><em>Selected</em></div>
+                <div class="bm-room"><b></b><span>Villa</span><em>2 left</em></div>
+              </div>
+              <div class="bm-pay">Pay with Razorpay →</div>
+              <div class="bm-ok">✓ Booking confirmed</div>
+            </div>
+            <span class="shot-hint">View code on GitHub ↗</span>
+          </a>
+          <div class="project-body">
+            <div class="project-header">
+              <h3>Kiyaraa Resort</h3>
+              <a href="https://github.com/MANEESHA-KONDAPUREDDY/kiyaraa" target="_blank" rel="noopener" class="project-link" aria-label="Kiyaraa code on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+            <div class="project-kicker">Full-stack booking system</div>
+            <p class="project-desc">
+              Resort booking system built end-to-end: a React front end consuming a PHP/MySQL API, with room selection,
+              availability handling and booking confirmation. Razorpay handles online payments and order state.
+            </p>
+            <div class="project-tags">
+              <span>React</span><span>PHP</span><span>MySQL</span><span>Razorpay</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sri Veda -->
+        <article class="project-card clip-reveal" data-cat="personal">
+          <a class="shot" href="https://maneesha-kondapureddy.github.io/sri-veda-real-estates/" target="_blank" rel="noopener" aria-label="Open Sri Veda Real Estates">
+            <div class="shot-bar"><i></i><i></i><i></i><span>Sri Veda Real Estates</span></div>
+            <div class="shot-view"><img src="assets/projects/sriveda.webp" alt="Sri Veda Real Estates website" loading="lazy" width="760" height="1456" /></div>
+            <span class="shot-hint">Hover to scroll ↓</span>
+          </a>
+          <div class="project-body">
+            <div class="project-header">
+              <h3>Sri Veda Real Estates</h3>
+              <a href="https://maneesha-kondapureddy.github.io/sri-veda-real-estates/" target="_blank" rel="noopener" class="project-link" aria-label="Visit Sri Veda Real Estates">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+            <div class="project-kicker">Client website · Ongole</div>
+            <p class="project-desc">
+              Property-listing site built and delivered for a real-estate client in Ongole, with animated, mobile-first layouts.
+            </p>
+            <div class="project-tags">
+              <span>React</span><span>Tailwind CSS</span><span>Framer Motion</span><span>Vite</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Manaa Illuu -->
+        <article class="project-card clip-reveal" data-cat="personal">
+          <a class="shot" href="https://maneesha-kondapureddy.github.io/manailluu-website/" target="_blank" rel="noopener" aria-label="Open Manaa Illuu Properties">
+            <div class="shot-bar"><i></i><i></i><i></i><span>Manaa Illuu Properties</span></div>
+            <div class="shot-view"><img src="assets/projects/manailluu.webp" alt="Manaa Illuu Properties website" loading="lazy" width="760" height="1455" /></div>
+            <span class="shot-hint">Hover to scroll ↓</span>
+          </a>
+          <div class="project-body">
+            <div class="project-header">
+              <h3>Manaa Illuu Properties</h3>
+              <a href="https://maneesha-kondapureddy.github.io/manailluu-website/" target="_blank" rel="noopener" class="project-link" aria-label="Visit Manaa Illuu Properties">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+            <div class="project-kicker">Real-estate website</div>
+            <p class="project-desc">
+              Modern real-estate site for buying, selling and renting in Guntur, Vijayawada, Hyderabad and Vizag —
+              buy / rent / sell search, service cards and property listings.
+            </p>
+            <div class="project-tags">
+              <span>React</span><span>Vite</span><span>Tailwind CSS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- StylePalette -->
+        <article class="project-card clip-reveal" data-cat="personal">
+          <a class="shot" href="https://stylepalette.in" target="_blank" rel="noopener" aria-label="Open StylePalette">
+            <div class="shot-bar"><i></i><i></i><i></i><span>stylepalette.in</span></div>
+            <div class="shot-view"><img src="assets/projects/stylepalette.webp" alt="StylePalette boutique website" loading="lazy" width="760" height="1462" /></div>
+            <span class="shot-hint">Hover to scroll ↓</span>
+          </a>
+          <div class="project-body">
+            <div class="project-header">
+              <h3>StylePalette</h3>
+              <a href="https://stylepalette.in" target="_blank" rel="noopener" class="project-link" aria-label="Visit StylePalette">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+            <div class="project-kicker">Boutique website</div>
+            <p class="project-desc">
+              Responsive website for a designer tailoring &amp; embroidery boutique, with category menus for sarees,
+              lehengas, men's and kids' wear and mobile-first product browsing.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="more-link reveal">
+        <a href="https://github.com/MANEESHA-KONDAPUREDDY" target="_blank" rel="noopener" class="btn btn-secondary magnetic">
+          More on GitHub
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
       </div>
     </div>
   </section>
@@ -581,18 +730,18 @@
   <!-- Contact -->
   <section class="section" id="contact">
     <div class="container">
-      <div class="contact-card reveal">
+      <div class="contact-card scale-in">
         <div class="contact-bg-grid"></div>
         <div class="contact-content">
           <span class="section-num">05</span>
-          <h2 class="contact-title">Let's build something <span class="gradient-text">great</span> together.</h2>
+          <h2 class="contact-title">Let's build something <span class="gradient-text shimmer">great</span> together.</h2>
           <p class="contact-sub">
-            I'm actively looking for Software Engineer, Frontend, Backend, or Full-Stack roles starting June 2026.
-            Open to relocation across India. Drop me a line — I respond within 24 hours.
+            I'm looking for Full-Stack, Frontend and Web Developer roles. Available to join immediately and open to
+            relocation across India. Drop me a line — I respond within 24 hours.
           </p>
 
-          <div class="contact-grid">
-            <a href="mailto:maneesha.k2110@gmail.com" class="contact-item">
+          <div class="contact-grid" data-stagger>
+            <a href="mailto:maneesha.k2110@gmail.com" class="contact-item fade-up">
               <div class="contact-icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
@@ -605,7 +754,7 @@
               </div>
             </a>
 
-            <a href="tel:+918309058346" class="contact-item">
+            <a href="tel:+918309058346" class="contact-item fade-up">
               <div class="contact-icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
@@ -617,7 +766,7 @@
               </div>
             </a>
 
-            <a href="https://github.com" target="_blank" rel="noopener" class="contact-item">
+            <a href="https://github.com/MANEESHA-KONDAPUREDDY" target="_blank" rel="noopener" class="contact-item fade-up">
               <div class="contact-icon">
                 <svg viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
@@ -625,11 +774,11 @@
               </div>
               <div>
                 <div class="contact-label">GitHub</div>
-                <div class="contact-value">@maneesha-k</div>
+                <div class="contact-value">MANEESHA-KONDAPUREDDY</div>
               </div>
             </a>
 
-            <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-item">
+            <a href="https://www.linkedin.com/in/maneesha-kondapureddy/" target="_blank" rel="noopener" class="contact-item fade-up">
               <div class="contact-icon">
                 <svg viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.063 2.063 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
@@ -637,7 +786,7 @@
               </div>
               <div>
                 <div class="contact-label">LinkedIn</div>
-                <div class="contact-value">/in/maneesha-k</div>
+                <div class="contact-value">/in/maneesha-kondapureddy</div>
               </div>
             </a>
           </div>
@@ -653,7 +802,7 @@
             <div class="email-content">
               <div class="email-label">Please mail me at</div>
               <div class="email-address" id="emailAddress">maneesha.k2110@gmail.com</div>
-              <div class="email-note">I respond within 24 hours · Recruiters & teams welcome</div>
+              <div class="email-note">I respond within 24 hours · Recruiters &amp; teams welcome</div>
             </div>
             <button class="email-copy" id="copyEmail" aria-label="Copy email">
               <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -675,8 +824,8 @@
   <footer class="footer">
     <div class="container footer-container">
       <div class="footer-brand">
-        <span class="logo-bracket">&lt;</span>MK<span class="logo-bracket">/&gt;</span>
-        <span>Built with HTML, CSS & JavaScript · 2026</span>
+        <span><span class="logo-bracket">&lt;</span>MK<span class="logo-bracket">/&gt;</span></span>
+        <span>Built with HTML, CSS &amp; JavaScript · 2026</span>
       </div>
       <div class="footer-links">
         <a href="#home">Home</a>
@@ -686,6 +835,12 @@
       </div>
     </div>
   </footer>
+
+  <!-- Back to top with scroll ring -->
+  <a href="#home" class="to-top" id="toTop" aria-label="Back to top">
+    <svg class="to-top-ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" /></svg>
+    <svg class="to-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
 
   <script src="script.js"></script>
 </body>
