@@ -20,14 +20,6 @@
 </head>
 <body>
 
-  <!-- Intro loader -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <div class="loader-logo">
-      <span class="lb lb-l">&lt;</span><span class="lm">MK</span><span class="lb lb-r">/&gt;</span>
-    </div>
-    <div class="loader-bar"><span></span></div>
-  </div>
-
   <!-- Scroll progress bar -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
@@ -37,8 +29,9 @@
   <!-- Navigation -->
   <nav class="nav" id="nav">
     <div class="nav-container">
-      <a href="#home" class="nav-logo">
-        <span class="logo-bracket">&lt;</span>MK<span class="logo-bracket">/&gt;</span>
+      <a href="#home" class="brand" aria-label="Maneesha Kondapureddy — home">
+        <span class="brand-mark">MK</span>
+        <span class="brand-name">Maneesha<span class="brand-dot">.</span></span>
       </a>
       <div class="nav-menu" id="navMenu">
         <ul class="nav-links">
@@ -191,18 +184,35 @@
   <section class="marquee-section">
     <div class="marquee">
       <div class="marquee-track">
-        <span class="m-text">Full-Stack Developer</span><span class="m-star">✦</span>
-        <span class="m-text">4 Live Production Apps</span><span class="m-star">✦</span>
-        <span class="m-text">End-to-End Delivery</span><span class="m-star">✦</span>
-        <span class="m-text">B.Tech CSE 2026</span><span class="m-star">✦</span>
-        <span class="m-text">Available Immediately</span><span class="m-star">✦</span>
-        <span class="m-text">Open to Relocation</span><span class="m-star">✦</span>
-        <span class="m-text">Full-Stack Developer</span><span class="m-star">✦</span>
-        <span class="m-text">4 Live Production Apps</span><span class="m-star">✦</span>
-        <span class="m-text">End-to-End Delivery</span><span class="m-star">✦</span>
-        <span class="m-text">B.Tech CSE 2026</span><span class="m-star">✦</span>
-        <span class="m-text">Available Immediately</span><span class="m-star">✦</span>
-        <span class="m-text">Open to Relocation</span><span class="m-star">✦</span>
+        <span class="m-text">Full-Stack Developer</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">4 Live Production Apps</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">SaaS Builder</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">End-to-End Delivery</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">B.Tech CSE</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">Available Now</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">Open to Relocation</span>
+        <span class="m-star">✦</span>
+        <!-- duplicate for seamless loop -->
+        <span class="m-text">Full-Stack Developer</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">4 Live Production Apps</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">SaaS Builder</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">End-to-End Delivery</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">B.Tech CSE</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">Available Now</span>
+        <span class="m-star">✦</span>
+        <span class="m-text">Open to Relocation</span>
+        <span class="m-star">✦</span>
       </div>
     </div>
     <div class="marquee marquee-reverse">
@@ -608,6 +618,43 @@
           </div>
         </article>
 
+        <!-- Resume2Website -->
+        <article class="project-card clip-reveal" data-cat="personal">
+          <div class="project-badge">SaaS</div>
+          <div class="project-visual r2w-visual">
+            <div class="project-mockup r2w">
+              <div class="mockup-bar"></div>
+              <div class="mockup-content">
+                <div class="mockup-line w-80"></div>
+                <div class="mockup-line w-60"></div>
+                <div class="mockup-line w-90"></div>
+                <div class="mockup-cta">Convert Resume →</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-header">
+              <h3>Resume2Website</h3>
+              <span class="project-status" title="Site is being rebuilt">
+                <span class="status-dot-amber"></span>
+                Rebuilding
+              </span>
+            </div>
+            <p class="project-desc">
+              End-to-end SaaS that converts resume PDFs into deploy-ready portfolio websites with zero manual editing.
+              Built solo and shipped to a live domain in under 4 weeks.
+            </p>
+            <ul class="project-highlights">
+              <li>Custom PDF text extraction pipeline</li>
+              <li>Dynamic multi-template renderer</li>
+              <li>One-click ZIP download flow</li>
+            </ul>
+            <div class="project-tags">
+              <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>PDF Parser</span>
+            </div>
+          </div>
+        </article>
+
         <!-- Kiyaraa -->
         <article class="project-card clip-reveal" data-cat="personal">
           <a class="shot shot-mock" href="https://github.com/MANEESHA-KONDAPUREDDY/kiyaraa" target="_blank" rel="noopener" aria-label="Open Kiyaraa Resort code on GitHub">
@@ -705,11 +752,15 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
               </a>
             </div>
-            <div class="project-kicker">Boutique website</div>
+            <div class="project-kicker">Fashion e-commerce</div>
             <p class="project-desc">
-              Responsive website for a designer tailoring &amp; embroidery boutique, with category menus for sarees,
-              lehengas, men's and kids' wear and mobile-first product browsing.
+              Responsive fashion e-commerce platform with category filtering and mobile-first product discovery.
             </p>
+            <ul class="project-highlights">
+              <li>Mobile-first responsive design</li>
+              <li>Clean component hierarchy</li>
+              <li>Optimized navigation UX</li>
+            </ul>
             <div class="project-tags">
               <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
             </div>
@@ -736,8 +787,8 @@
           <span class="section-num">05</span>
           <h2 class="contact-title">Let's build something <span class="gradient-text shimmer">great</span> together.</h2>
           <p class="contact-sub">
-            I'm looking for Full-Stack, Frontend and Web Developer roles. Available to join immediately and open to
-            relocation across India. Drop me a line — I respond within 24 hours.
+            I'm actively looking for Software Engineer, Frontend, Backend, or Full-Stack roles — available to join
+            immediately. Open to relocation across India. Drop me a line — I respond within 24 hours.
           </p>
 
           <div class="contact-grid" data-stagger>
@@ -824,7 +875,10 @@
   <footer class="footer">
     <div class="container footer-container">
       <div class="footer-brand">
-        <span><span class="logo-bracket">&lt;</span>MK<span class="logo-bracket">/&gt;</span></span>
+        <a href="#home" class="brand brand-footer" aria-label="Back to top">
+          <span class="brand-mark">MK</span>
+          <span class="brand-name">Maneesha Kondapureddy<span class="brand-dot">.</span></span>
+        </a>
         <span>Built with HTML, CSS &amp; JavaScript · 2026</span>
       </div>
       <div class="footer-links">

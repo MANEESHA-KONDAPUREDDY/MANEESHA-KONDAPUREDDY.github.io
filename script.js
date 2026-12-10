@@ -36,7 +36,7 @@ if (particles && !reduceMotion) {
   }
 }
 
-// ========== Intro loader -> hero entrance ==========
+// ========== Hero entrance ==========
 let started = false;
 function startPage() {
   if (started) return;
@@ -46,12 +46,9 @@ function startPage() {
     document.querySelectorAll('.hero .count').forEach(countUp);
   }, reduceMotion ? 0 : 900);
 }
-const t0 = performance.now();
-window.addEventListener('load', () => {
-  const wait = reduceMotion ? 0 : Math.max(0, 1000 - (performance.now() - t0));
-  setTimeout(startPage, wait);
-});
-setTimeout(startPage, 3000); // failsafe if some asset hangs
+// script sits at the end of <body>, so the DOM is ready: start on the next frames
+requestAnimationFrame(() => requestAnimationFrame(startPage));
+setTimeout(startPage, 1500); // failsafe
 
 // ========== Count-up numbers ==========
 function countUp(el) {
